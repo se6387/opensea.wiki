@@ -2,7 +2,7 @@
 Met to discuss project requirement and fundamentals. Installed software.
 
 9/21
-Begin Phase 1: Learning Scrapy toolkit through tutorial
+Begin Phase 1: Learning Scrapy toolkit through tutorial<br>
 Discussed Scrapy and started tutorial process.
 
 9/28
