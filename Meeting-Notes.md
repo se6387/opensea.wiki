@@ -1,5 +1,3 @@
-Meeting Notes:
-
 9/14
 Met to discuss project requirement and fundamentals. Installed software.
 
