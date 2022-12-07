@@ -2,8 +2,7 @@ To run the program, first make sure Python is installed in the user’s system. 
 
 https://www.python.org/downloads/
 
-	To allow the system to function, Scrapy must be installed in the system or virtual environment the user is <br>
-employing to run the scrapers. To install Scrapy in your system, type the following into the user’s command line:
+To allow the system to function, Scrapy must be installed in the system or virtual environment the user is employing to run the scrapers. To install Scrapy in your system, type the following into the user’s command line:
 
 pip install scrapy
 
