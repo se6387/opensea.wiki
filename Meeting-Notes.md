@@ -11,11 +11,6 @@ Begin Phase 2: Setting up spider process and initial run
 Set up a project and got Scrapy to run on Ahadu's laptop. Started sample project.
 
 10/5
-End Phase 1.
-Begin Phase 2: Setting up spider process and initial run
-Set up a project and got Scrapy to run on Ahadu's laptop. Started sample project.
-
-10/5
 End Phase 2.
 Begin Phase 3: Crawling collection details
 Team completed tutorial. Technical issues encountered on Zach and Walid's systems, Ahadu to drive.
